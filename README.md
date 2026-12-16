@@ -48,3 +48,7 @@ Nothing to run yet. The first milestone is M0 in [docs/server-plan.md](docs/serv
 ## Licence
 
 To be decided before the first public release.
+
+## Development
+
+[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
